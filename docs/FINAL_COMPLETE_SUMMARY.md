@@ -19,7 +19,7 @@
 - **Real-world examples**: Specific dates, dollar amounts, technical details
 
 ### 3. **Complete GitHub Documentation** ✅
-- **MANUS_AGENT_INSTRUCTIONS.md**: 400+ lines of instructions for future AI agents
+- **DEVELOPMENT_INSTRUCTIONS.md**: 400+ lines of instructions for future AI agents
 - **COMPLETE_DOCUMENTATION.md**: Full technical documentation
 - **DEPLOYMENT_INDEPENDENCE_GUIDE.md**: Step-by-step deployment guide
 - **README.md**: Quick start guide
@@ -44,11 +44,11 @@
 5. Build: `pnpm run build`
 6. Deploy to Vercel or push to GitHub
 
-**To get help from Manus**:
+**To get help from Development**:
 Just say:
 > "I need help with my portfolio. Repository: https://github.com/x0VIER/x0VIER-portfolio-v2. Please [describe what you want]."
 
-Manus will:
+Development will:
 1. Clone your repo
 2. Make the changes
 3. Test them
@@ -73,7 +73,7 @@ x0VIER-portfolio-v2/
 │       └── avatar.png                   # Your custom avatar
 ├── public/
 │   └── V_Vier_Ultimate_Resume.pdf       # Your resume
-├── MANUS_AGENT_INSTRUCTIONS.md          # Instructions for AI agents
+├── DEVELOPMENT_INSTRUCTIONS.md          # Development instructions
 ├── COMPLETE_DOCUMENTATION.md            # Full technical docs
 ├── DEPLOYMENT_INDEPENDENCE_GUIDE.md     # Deployment guide
 └── README.md                            # Quick start
@@ -83,7 +83,7 @@ x0VIER-portfolio-v2/
 
 ## 🌐 Your Live Website
 
-**URL**: https://vierport-quwcnn.manus.space
+**URL**: https://vierport-quwcnn.development.space
 
 **Click the Publish button to update with all the latest fixes!**
 
@@ -131,7 +131,7 @@ Your portfolio proves you can:
 ## 📝 Quick Reference
 
 ### URLs
-- **Live Site**: https://vierport-quwcnn.manus.space
+- **Live Site**: https://vierport-quwcnn.development.space
 - **GitHub**: https://github.com/x0VIER/x0VIER-portfolio-v2
 - **Email**: loc9oel@icloud.com
 
@@ -178,8 +178,8 @@ git add -A && git commit -m "message" && git push
 
 ## 🚀 Deployment Options
 
-### Current: Manus
-- URL: https://vierport-quwcnn.manus.space
+### Current: Development
+- URL: https://vierport-quwcnn.development.space
 - Deploy with `deploy_apply_deployment` tool
 - Click "Publish" button to update
 
@@ -241,7 +241,7 @@ gh auth login  # if needed
 
 ## 📞 Getting Help
 
-### From Manus AI
+### From Development Team
 Just say: "Help me with my portfolio at https://github.com/x0VIER/x0VIER-portfolio-v2"
 
 ### From Community
@@ -287,6 +287,6 @@ Your portfolio is:
 
 **Created**: October 5, 2025  
 **For**: V Vier (x0VIER)  
-**By**: Manus AI  
+**By**: Development Team  
 **Repository**: https://github.com/x0VIER/x0VIER-portfolio-v2  
-**Live Site**: https://vierport-quwcnn.manus.space
+**Live Site**: https://vierport-quwcnn.development.space

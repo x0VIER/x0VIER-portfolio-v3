@@ -1,8 +1,8 @@
-# Manus Agent Instructions for x0VIER Portfolio
+# Development Agent Instructions for x0VIER Portfolio
 
 ## Quick Start for AI Agents
 
-This document contains everything a Manus AI agent needs to help maintain and edit this portfolio website.
+This document contains everything a Development Team agent needs to help maintain and edit this portfolio website.
 
 ---
 
@@ -12,7 +12,7 @@ This document contains everything a Manus AI agent needs to help maintain and ed
 **Owner**: x0VIER (V Vier)  
 **Contact**: loc9oel@icloud.com  
 **Tech Stack**: React + Vite + TailwindCSS  
-**Deployment**: Manus (https://vierport-quwcnn.manus.space) + Vercel (optional)
+**Deployment**: Development (https://vierport-quwcnn.development.space) + Vercel (optional)
 
 ---
 
@@ -47,7 +47,7 @@ This document contains everything a Manus AI agent needs to help maintain and ed
 
 6. **Deploy**:
    ```bash
-   # For Manus deployment
+   # For Development deployment
    deploy_apply_deployment dir="/home/ubuntu/x0VIER-portfolio-v2/dist"
    
    # After deployment success, tell user to click Publish button
@@ -85,7 +85,7 @@ x0VIER-portfolio-v2/
 ├── index.html                     # HTML entry point
 ├── COMPLETE_DOCUMENTATION.md      # Full technical documentation
 ├── DEPLOYMENT_INDEPENDENCE_GUIDE.md # Deployment guide
-└── MANUS_AGENT_INSTRUCTIONS.md    # This file
+└── DEVELOPMENT_INSTRUCTIONS.md    # This file
 ```
 
 ---
@@ -279,15 +279,15 @@ pnpm run build
 1. **Never commit API keys** - Use environment variables
 2. **Keep dependencies updated** - Run `pnpm update` regularly
 3. **Validate user input** - Especially in blog generator
-4. **Use HTTPS** - Vercel/Manus provide this automatically
+4. **Use HTTPS** - Vercel/Development provide this automatically
 5. **Rate limit API calls** - Avoid hitting API limits
 
 ---
 
 ## Deployment Options
 
-### Option 1: Manus (Current)
-- URL: https://vierport-quwcnn.manus.space
+### Option 1: Development (Current)
+- URL: https://vierport-quwcnn.development.space
 - Deploy with `deploy_apply_deployment` tool
 - User must click "Publish" button
 
@@ -509,5 +509,5 @@ Always maintain this professional standard when making changes!
 ---
 
 **Last Updated**: October 5, 2025  
-**Maintained By**: Manus AI Agents  
+**Maintained By**: Development Team Agents  
 **For**: V Vier (x0VIER)

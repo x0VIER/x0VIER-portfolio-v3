@@ -9,7 +9,7 @@ I've created a **complete, independent portfolio** with EVERYTHING documented!
 ## 📦 What You Have
 
 ### 1. **Live Website**
-- **URL**: https://vierport-quwcnn.manus.space
+- **URL**: https://vierport-quwcnn.development.space
 - **Status**: Published and live
 - **Features**: All 12 features working (crypto, news, AI blog, etc.)
 
@@ -99,10 +99,10 @@ I've created a **complete, independent portfolio** with EVERYTHING documented!
 - Input validation
 - External links open safely
 
-### ✅ Independent from Manus
+### ✅ Independent from Development
 - Complete source code in your GitHub
 - Can deploy to Vercel, Netlify, GitHub Pages, or your own server
-- No dependency on Manus platform
+- No dependency on Development platform
 - You own everything
 
 ### ✅ Easy to Edit
@@ -288,7 +288,7 @@ Your portfolio proves you can:
 - [x] AI agent instructions
 - [x] Troubleshooting guide
 - [x] Backup strategy
-- [x] Independence from Manus
+- [x] Independence from Development
 
 ---
 
@@ -391,7 +391,7 @@ Your portfolio proves you can:
 
 ## 📞 Quick Reference
 
-**Live Site**: https://vierport-quwcnn.manus.space  
+**Live Site**: https://vierport-quwcnn.development.space  
 **GitHub**: https://github.com/x0VIER/x0VIER-portfolio-v2  
 **Email**: loc9oel@icloud.com  
 **GitHub Profile**: https://github.com/x0VIER

@@ -1,6 +1,6 @@
 # Portfolio Independence & Deployment Guide
 
-**Goal**: Make your portfolio completely independent from Manus, hosted on your own infrastructure with a custom domain.
+**Goal**: Make your portfolio completely independent from Development, hosted on your own infrastructure with a custom domain.
 
 ---
 
@@ -20,7 +20,7 @@
 7. **Done!** You'll get a URL like: `x0vier-portfolio.vercel.app`
 
 **Your site is now:**
-✅ Independent from Manus
+✅ Independent from Development
 ✅ Auto-deploys from GitHub
 ✅ Has HTTPS automatically
 ✅ Hosted on global CDN (fast everywhere)
@@ -490,7 +490,7 @@ Your portfolio is fully independent when:
 - [ ] Analytics enabled (optional)
 - [ ] Backup strategy in place
 - [ ] Documentation saved locally
-- [ ] You can edit and redeploy without Manus
+- [ ] You can edit and redeploy without Development
 
 ---
 
@@ -520,4 +520,4 @@ You can:
 ✅ Own your domain
 ✅ Control all data
 
-**No more dependency on Manus or any single platform!**
+**No more dependency on Development or any single platform!**

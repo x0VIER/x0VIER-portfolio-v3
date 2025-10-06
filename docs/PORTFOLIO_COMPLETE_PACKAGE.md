@@ -3,7 +3,7 @@
 ## 📦 What You Have Now
 
 ### 🌐 Live Portfolio Website
-**URL:** https://vierport-quwcnn.manus.space (after you click Publish)
+**URL:** https://vierport-quwcnn.development.space (after you click Publish)
 
 Your portfolio features:
 - ✅ **Interactive skill boxes** - Click any skill to see detailed projects and capabilities
@@ -133,7 +133,7 @@ Your portfolio features:
    V Vier
    IT Infrastructure Engineer | System Administrator
    📧 loc9oel@icloud.com
-   🌐 https://vierport-quwcnn.manus.space
+   🌐 https://vierport-quwcnn.development.space
    💻 github.com/x0VIER
    ```
 

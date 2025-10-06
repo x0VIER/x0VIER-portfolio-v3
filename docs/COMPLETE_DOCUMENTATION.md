@@ -1,6 +1,6 @@
 # x0VIER Portfolio - Complete Documentation
 
-**Live Site**: https://vierport-quwcnn.manus.space  
+**Live Site**: https://vierport-quwcnn.development.space  
 **GitHub**: https://github.com/x0VIER/x0VIER-portfolio-v2  
 **Owner**: x0VIER (V Vier)  
 **Contact**: loc9oel@icloud.com
@@ -370,8 +370,8 @@ pnpm run build
 
 ### Current Deployment
 
-- **Platform**: Manus Hosting
-- **URL**: https://vierport-quwcnn.manus.space
+- **Platform**: Development Hosting
+- **URL**: https://vierport-quwcnn.development.space
 - **Auto-deploy**: No (manual publish)
 - **HTTPS**: Yes (automatic)
 
@@ -745,7 +745,7 @@ git commit -m "Description of changes"
 git push origin main
 
 # 5. Deploy (if using Vercel, auto-deploys)
-# Or use Manus deployment tool
+# Or use Development deployment tool
 ```
 
 ---
@@ -806,7 +806,7 @@ git push origin main
 **Portfolio Owner**: x0VIER (V Vier)  
 **Email**: loc9oel@icloud.com  
 **GitHub**: https://github.com/x0VIER  
-**Portfolio**: https://vierport-quwcnn.manus.space
+**Portfolio**: https://vierport-quwcnn.development.space
 
 **For Technical Issues:**
 1. Check this documentation first
@@ -828,7 +828,7 @@ git push origin main
 **Design Inspiration**: Terminal aesthetics, VS Code, minimal developer portfolios  
 **Libraries**: React, Vite, @tsparticles, and many open-source tools  
 **APIs**: GitHub, CoinGecko, RSS2JSON (all free tiers)  
-**Hosting**: Manus (current), ready for Vercel/Netlify
+**Hosting**: Development (current), ready for Vercel/Netlify
 
 ---
 

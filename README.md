@@ -9,7 +9,7 @@
 
 **Modern IT Professional Portfolio | System Administration | Cloud Engineering | Cybersecurity**
 
-[🌐 Live Demo](https://vierport-quwcnn.manus.space) · [📝 Full Chat History](./CHAT_HISTORY.md) · [🐛 Report Bug](https://github.com/x0VIER/x0VIER-portfolio-v3/issues) · [✨ Request Feature](https://github.com/x0VIER/x0VIER-portfolio-v3/issues)
+[🌐 Live Demo](https://vierport-quwcnn.development.space) · [📝 Full Chat History](./CHAT_HISTORY.md) · [🐛 Report Bug](https://github.com/x0VIER/x0VIER-portfolio-v3/issues) · [✨ Request Feature](https://github.com/x0VIER/x0VIER-portfolio-v3/issues)
 
 </div>
 
@@ -96,7 +96,7 @@ This is a **production-ready portfolio website** built for IT professionals, sys
 - **OpenAI API** - Blog generation (optional)
 
 ### Deployment
-- **Manus** (current)
+- **Development** (current)
 - **Vercel** (recommended)
 - **Netlify** (alternative)
 - **GitHub Pages** (free option)
@@ -164,7 +164,7 @@ x0VIER-portfolio-v3/
 │   └── V_Vier_Ultimate_Resume.pdf # Resume PDF
 ├── docs/
 │   ├── COMPLETE_DOCUMENTATION.md  # Technical docs
-│   ├── MANUS_AGENT_INSTRUCTIONS.md # AI agent guide
+│   ├── DEVELOPMENT_INSTRUCTIONS.md # Development guide
 │   └── screenshots/               # Screenshots
 ├── CHAT_HISTORY.md                # Full development history
 ├── CONTRIBUTING.md                # Contribution guide
@@ -263,18 +263,18 @@ pnpm run deploy
 |----------|-------------|
 | [CHAT_HISTORY.md](./CHAT_HISTORY.md) | **Complete development history** - Read this first! |
 | [docs/COMPLETE_DOCUMENTATION.md](./docs/COMPLETE_DOCUMENTATION.md) | Full technical documentation (50+ pages) |
-| [docs/MANUS_AGENT_INSTRUCTIONS.md](./docs/MANUS_AGENT_INSTRUCTIONS.md) | Instructions for AI agents (400+ lines) |
+| [docs/DEVELOPMENT_INSTRUCTIONS.md](./docs/DEVELOPMENT_INSTRUCTIONS.md) | Development instructions (400+ lines) |
 | [docs/DEPLOYMENT_INDEPENDENCE_GUIDE.md](./docs/DEPLOYMENT_INDEPENDENCE_GUIDE.md) | Deployment and hosting guide |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | How to contribute |
 
 ---
 
-## 🤖 For Manus AI Agents
+## 🤖 For Development Team Agents
 
 **To help the user with this portfolio:**
 
 1. Read [CHAT_HISTORY.md](./CHAT_HISTORY.md) for full context
-2. Read [docs/MANUS_AGENT_INSTRUCTIONS.md](./docs/MANUS_AGENT_INSTRUCTIONS.md) for detailed instructions
+2. Read [docs/DEVELOPMENT_INSTRUCTIONS.md](./docs/DEVELOPMENT_INSTRUCTIONS.md) for detailed instructions
 3. Clone the repo and start helping!
 
 ```bash
@@ -318,7 +318,7 @@ This project is licensed under the **MIT License** - see [LICENSE](./LICENSE) fo
 
 - 📧 Email: loc9oel@icloud.com
 - 🐙 GitHub: [@x0VIER](https://github.com/x0VIER)
-- 🌐 Portfolio: [vierport-quwcnn.manus.space](https://vierport-quwcnn.manus.space)
+- 🌐 Portfolio: [vierport-quwcnn.development.space](https://vierport-quwcnn.development.space)
 
 ---
 
@@ -328,7 +328,7 @@ This project is licensed under the **MIT License** - see [LICENSE](./LICENSE) fo
 - **Particle Effects**: @tsparticles
 - **Icons**: Lucide React
 - **APIs**: GitHub, CoinGecko, The Hacker News
-- **Built with**: Manus AI
+- **Built with**: Development Team
 
 ---
 
@@ -351,6 +351,6 @@ This portfolio demonstrates:
 
 **Made with 💜 by [x0VIER](https://github.com/x0VIER)**
 
-**Built with 🤖 by [Manus AI](https://manus.im)**
+**Built with 🤖 by [Development Team](https://development.im)**
 
 </div>
